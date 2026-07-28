@@ -1,0 +1,1 @@
+<?php get_header();?><main><h1>Al Waqiah Premium</h1><p>Sprint 01 Foundation</p></main><?php get_footer();?>
